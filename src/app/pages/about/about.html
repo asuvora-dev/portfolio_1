@@ -9,7 +9,14 @@
 
   <div class="about__body">
     <figure class="about__portrait">
-      <img src="/images/my_photo-sail.jpg" alt="Portrait of Anna" />
+      <img
+        src="/generated/my_photo-sail-400.webp"
+        srcset="/generated/my_photo-sail-400.webp 400w, /generated/my_photo-sail-800.webp 800w"
+        sizes="(min-width: 768px) 450px, 300px"
+        width="800"
+        height="800"
+        alt="Portrait of Anna"
+      />
     </figure>
 
     <div class="about__copy">
@@ -24,7 +31,7 @@
         working philosophy.
       </p>
 
-      <h3 class="about__values-title">What I value</h3>
+      <h2 class="about__values-title">What I value</h2>
       <ul class="about__values" role="list">
         @for (value of values; track value.title) {
           <li class="about__value">

@@ -35,7 +35,7 @@ export const profile = {
   location: "Larnaca, Cyprus, 6041",
   email: "anna.svrva@gmail.com",
   links: [
-    { label: "github.com/annasvrv",   href: "https://github.com/annasvrv" },
+    { label: "github.com/asuvora-dev", href: "https://github.com/asuvora-dev" },
     { label: "linkedin.com/in/annasvrv", href: "https://www.linkedin.com/in/annasvrv/" },
   ] satisfies readonly ContactLink[] as readonly ContactLink[],
   /** Path served from public/. Update when the PDF export is refreshed. */

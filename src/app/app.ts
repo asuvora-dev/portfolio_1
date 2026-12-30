@@ -18,7 +18,14 @@ export class App {
 
   protected readonly watermarkSrc = computed(() =>
     this.theme.mode() === "dark"
-      ? "/watermarks/sailboat-cream-18.png"
-      : "/watermarks/sailboat-ink-12.png",
+      ? "/generated/sailboat-cream-18-700.webp"
+      : "/generated/sailboat-ink-12-700.webp",
   );
+
+  // With <base href="/"> a plain "#main" link would leave the current page
+  // for the home page, so move focus here instead.
+  protected skipToMain(event: Event, main: HTMLElement): void {
+    event.preventDefault();
+    main.focus();
+  }
 }

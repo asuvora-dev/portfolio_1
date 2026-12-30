@@ -88,13 +88,13 @@ async function main() {
 
   // 3. Web manifest for PWA install dialogs.
   const manifest = {
-    name: "Anna Severova — Portfolio",
+    name: "Anna Suvorova — Portfolio",
     short_name: "AnnaS",
     start_url: "/",
     scope: "/",
     display: "standalone",
-    background_color: "rgb(236 233 230)",
-    theme_color: "rgb(236 233 230)",
+    background_color: "#f0ebdd",
+    theme_color: "#f0ebdd",
     icons: [
       { src: "/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any maskable" },
       { src: "/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any maskable" },

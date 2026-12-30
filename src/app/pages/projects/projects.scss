@@ -86,16 +86,6 @@
     }
   }
 
-  &__frame-placeholder {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-style: italic;
-    color: var(--hrb-color-text-muted);
-  }
-
   &__copy {
     padding: 4px 18px 18px;
 

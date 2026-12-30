@@ -62,7 +62,9 @@
   }
 
   &__email {
-    display: inline-block;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
     margin-top: 10px;
     font-family: var(--hrb-font-family-display);
     font-size: clamp(24px, 4vw, 32px);

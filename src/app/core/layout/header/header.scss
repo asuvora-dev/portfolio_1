@@ -188,10 +188,19 @@ $sidebar-max-width: 412px;
     padding: 24px 22px;
     overflow-y: auto;
     transform: translateX(100%);
-    transition: transform 250ms var(--hrb-motion-ease);
+    // `visibility` keeps the closed drawer out of the tab order and away
+    // from screen readers; on tab-s+ the nav is always visible.
+    visibility: hidden;
+    transition:
+      transform 250ms var(--hrb-motion-ease),
+      visibility 250ms;
     z-index: 45;
 
-    .header--menu-open & { transform: translateX(0); }
+    .header--menu-open & {
+      transform: translateX(0);
+      visibility: visible;
+      transition: transform 250ms var(--hrb-motion-ease);
+    }
 
     @include breakpoints.tab-s {
       position: static;
@@ -203,6 +212,7 @@ $sidebar-max-width: 412px;
       box-shadow: none;
       padding: 0;
       overflow: visible;
+      visibility: visible;
       transform: none;
       transition: none;
       margin-inline: auto;

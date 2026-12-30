@@ -5,6 +5,7 @@
 }
 
 .main {
+  outline: none; // focused only by the skip link
   flex: 1;
   display: block;
   min-height: 0;
@@ -13,7 +14,7 @@
 
 // Direction C page-level sailboat watermark — matches the Frame
 // component in editorial.jsx: a single 420px boat, anchored at the
-// bottom-right corner of the document with -60/-60 bleed. The size
+// bottom-right corner of the document with 30px bleed. The size
 // stays constant across viewports by design: on mobile (360px wide)
 // the boat spans the full viewport as an oversize background mark; on
 // desktop it occupies only the right portion as a corner accent.
@@ -21,13 +22,19 @@
 // opacity is applied here.
 .page-watermark {
   position: absolute;
-  right: -30px;
-  bottom: -30px;
-  width: 350px;
+  right: 0;
+  bottom: 0;
+  width: min(320px, 100%);
+  height: 320px;
+  overflow: hidden;
   pointer-events: none;
   user-select: none;
-  overflow-y: hidden;
   opacity: 0.5;
+
+  img {
+    width: 350px;
+    max-width: none;
+  }
 }
 
 .skip-link {

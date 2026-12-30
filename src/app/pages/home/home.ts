@@ -3,7 +3,12 @@ import { RouterLink } from "@angular/router";
 
 import { LogoComponent } from "../../shared/logo/logo";
 import { WaveUnderlineComponent } from "../../shared/wave-underline/wave-underline";
-import { featuredProjects, projects } from "../../data/projects.data";
+import {
+  featuredProjects,
+  projectImageSrc,
+  projectImageSrcset,
+  projects,
+} from "../../data/projects.data";
 
 @Component({
   selector: "hrb-home-page",
@@ -17,4 +22,6 @@ export class HomePage {
   protected readonly featured = featuredProjects;
   protected readonly featuredCount = featuredProjects.length;
   protected readonly totalCount = projects.length;
+  protected readonly imageSrc = projectImageSrc;
+  protected readonly imageSrcset = projectImageSrcset;
 }

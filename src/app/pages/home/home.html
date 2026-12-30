@@ -18,7 +18,15 @@
     </div>
 
     <div class="home__hero-portrait">
-      <img src="/images/my_photo-sail.jpg" alt="Portrait of Anna" />
+      <img
+        src="/generated/my_photo-sail-400.webp"
+        srcset="/generated/my_photo-sail-400.webp 400w, /generated/my_photo-sail-800.webp 800w"
+        sizes="(min-width: 768px) 380px, 240px"
+        width="800"
+        height="800"
+        fetchpriority="high"
+        alt="Portrait of Anna"
+      />
     </div>
     <div class="home__hero-sticker" aria-hidden="true">
       <hrb-logo [size]="26" />
@@ -41,13 +49,21 @@
       @for (project of featured; track project.slug) {
         <li class="home__work-card">
           <a
-            [href]="project.demoUrl"
+            [href]="project.demoUrl ?? project.sourceUrl"
             target="_blank"
             rel="noopener noreferrer"
             class="home__work-link"
           >
             <div class="home__work-frame">
-              <img [src]="project.image.src" [alt]="project.image.alt" loading="lazy" />
+              <img
+                [src]="imageSrc(project, 480)"
+                [srcset]="imageSrcset(project)"
+                sizes="(min-width: 768px) 38vw, 70vw"
+                [width]="project.image.width"
+                [height]="project.image.height"
+                [alt]="project.image.alt"
+                loading="lazy"
+              />
             </div>
             <div class="home__work-meta">
               <h3>{{ project.title }}</h3>
