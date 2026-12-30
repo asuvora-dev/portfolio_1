@@ -36,7 +36,7 @@ export const profile = {
   email: "anna.svrva@gmail.com",
   links: [
     { label: "github.com/asuvora-dev", href: "https://github.com/asuvora-dev" },
-    { label: "linkedin.com/in/annasvrv", href: "https://www.linkedin.com/in/annasvrv/" },
+    { label: "linkedin.com/in/asuvora", href: "https://www.linkedin.com/in/asuvora/" },
   ] satisfies readonly ContactLink[] as readonly ContactLink[],
   /** Path served from public/. Update when the PDF export is refreshed. */
   pdfHref: "/anna-suvorova-cv.pdf",

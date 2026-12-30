@@ -88,7 +88,7 @@ async function main() {
 
   // 3. Web manifest for PWA install dialogs.
   const manifest = {
-    name: "Anna Suvorova — Portfolio",
+    name: "Anna — Portfolio",
     short_name: "AnnaS",
     start_url: "/",
     scope: "/",
