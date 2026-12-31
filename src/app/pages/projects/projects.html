@@ -7,7 +7,7 @@
 
   <ul class="projects__list" role="list">
     @for (project of rows(); track project.slug) {
-      <li class="projects__row" [class.projects__row--reverse]="project.imageReverse">
+      <li class="projects__row" [id]="project.slug" [class.projects__row--reverse]="project.imageReverse">
         <div class="projects__frame">
           <img
             [src]="imageSrc(project, 480)"
@@ -23,6 +23,7 @@
           <span class="projects__index">— {{ project.index }}</span>
           <h2 class="projects__name">{{ project.title }}</h2>
           <p class="projects__desc">{{ project.description }}</p>
+          <p class="projects__stack">{{ project.stack.join(' · ') }}</p>
           <div class="projects__links">
             @if (project.demoUrl) {
               <a
@@ -39,6 +40,9 @@
               <a class="projects__link projects__link--source" [href]="project.sourceUrl" [attr.aria-label]="'Source: ' + project.title" target="_blank" rel="noopener noreferrer">
                 Source →
               </a>
+            }
+            @if (project.note) {
+              <span class="projects__note">{{ project.note }}</span>
             }
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { NgTemplateOutlet } from "@angular/common";
 import { ChangeDetectionStrategy, Component } from "@angular/core";
 import { RouterLink } from "@angular/router";
 
@@ -14,7 +15,7 @@ import {
   selector: "hrb-home-page",
   standalone: true,
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, LogoComponent, WaveUnderlineComponent],
+  imports: [NgTemplateOutlet, RouterLink, LogoComponent, WaveUnderlineComponent],
   templateUrl: "./home.html",
   styleUrl: "./home.scss",
 })

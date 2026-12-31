@@ -48,12 +48,16 @@
     <ul class="home__work-grid" role="list">
       @for (project of featured; track project.slug) {
         <li class="home__work-card">
-          <a
-            [href]="project.demoUrl ?? project.sourceUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="home__work-link"
-          >
+          @if (project.demoUrl ?? project.sourceUrl; as url) {
+            <a [href]="url" target="_blank" rel="noopener noreferrer" class="home__work-link">
+              <ng-container [ngTemplateOutlet]="card" />
+            </a>
+          } @else {
+            <a routerLink="/projects" [fragment]="project.slug" class="home__work-link">
+              <ng-container [ngTemplateOutlet]="card" />
+            </a>
+          }
+          <ng-template #card>
             <div class="home__work-frame">
               <img
                 [src]="imageSrc(project, 480)"
@@ -69,7 +73,7 @@
               <h3>{{ project.title }}</h3>
               <span class="eyebrow">{{ project.tag }} · {{ project.year }}</span>
             </div>
-          </a>
+          </ng-template>
         </li>
       }
     </ul>

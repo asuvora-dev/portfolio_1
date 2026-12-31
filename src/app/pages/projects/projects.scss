@@ -50,6 +50,7 @@
     border: 1px solid var(--hrb-color-border-subtle);
     border-radius: 16px;
     overflow: hidden;
+    scroll-margin-top: 96px;
 
     @include breakpoints.tab-s {
       grid-template-columns: 1.1fr 1fr;
@@ -119,6 +120,17 @@
     @include breakpoints.tab-s {
       font-size: 14px;
     }
+  }
+
+  &__stack {
+    margin: 0 0 14px;
+    font-size: 13px;
+    font-weight: var(--hrb-font-weight-medium);
+  }
+
+  &__note {
+    font-size: 13px;
+    color: var(--hrb-color-text-muted);
   }
 
   &__links {

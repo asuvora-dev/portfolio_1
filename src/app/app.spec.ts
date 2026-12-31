@@ -41,11 +41,11 @@ describe('App', () => {
 });
 
 describe('project data', () => {
-  it('gives every project a link that does not point back at this site', () => {
+  it('gives every project a note or a link that does not point back at this site', () => {
     for (const project of projects) {
       const url = project.demoUrl ?? project.sourceUrl;
-      expect(url, project.title).toBeTruthy();
-      expect(url).not.toContain('//harbourproject-portfolio.netlify.app');
+      expect(url ?? project.note, project.title).toBeTruthy();
+      expect(url ?? '').not.toContain('//harbourproject-portfolio.netlify.app');
     }
   });
 

@@ -13,6 +13,8 @@ export interface Project {
   /** Leave out when the project is no longer hosted anywhere. */
   readonly demoUrl?: string;
   readonly sourceUrl?: string;
+  /** Shown instead of links when nothing is online yet. */
+  readonly note?: string;
   readonly image: {
     readonly file: string;
     readonly alt: string;
@@ -23,6 +25,54 @@ export interface Project {
 }
 
 export const projects: readonly Project[] = [
+  {
+    slug: 'cook-book',
+    title: 'Cook Book',
+    description:
+      'A recipe app for the phone: 65 dishes in English and Ukrainian, a servings scaler, and a cooking mode with timers that works offline.',
+    stack: ['Astro', 'TypeScript', 'PWA'],
+    tag: 'Web app',
+    year: '2026',
+    demoUrl: 'https://harbour-cook-book.netlify.app',
+    image: {
+      file: 'app_cook-book.jpg',
+      alt: 'Cook Book: recipe cards sorted by category',
+      width: 1920,
+      height: 1200,
+    },
+  },
+  {
+    slug: 'harbour-cinema',
+    title: 'Harbour Cinema',
+    description:
+      'A demo site for an invented cinema in Larnaca: films, show times, seat choice and a demo payment, in English and Greek.',
+    stack: ['Next.js', 'TypeScript', 'NestJS', 'PostgreSQL'],
+    tag: 'Full stack',
+    year: '2026',
+    note: 'Not online yet. Film images: TMDB.',
+    image: {
+      file: 'app_harbour-cinema.jpg',
+      alt: 'Harbour Cinema: home page with a film strip and the next show',
+      width: 1920,
+      height: 1200,
+    },
+  },
+  {
+    slug: 'snow-day',
+    title: 'Snow Day',
+    description:
+      'A calm winter game for the browser. Roll snowballs, build a snowman and play with a ginger cat.',
+    stack: ['HTML', 'CSS', 'JavaScript'],
+    tag: 'Game',
+    year: '2026',
+    demoUrl: 'https://harbour-snow-day.netlify.app',
+    image: {
+      file: 'app_snow-day.jpg',
+      alt: 'Snow Day: a snowman and a ginger cat in the snow',
+      width: 1920,
+      height: 1200,
+    },
+  },
   {
     slug: 'binabox_as',
     title: 'Binabox Website',
@@ -58,7 +108,7 @@ export const projects: readonly Project[] = [
   {
     slug: 'react-weather-app',
     title: 'React Weather',
-    description: 'Same brief, rebuilt with hooks and components.',
+    description: 'A weather app from my first React steps: search any city and see the week ahead.',
     stack: ['HTML', 'CSS', 'React'],
     tag: 'React',
     year: '2022',
@@ -68,68 +118,6 @@ export const projects: readonly Project[] = [
       alt: 'React weather app screenshot',
       width: 1344,
       height: 930,
-    },
-  },
-  {
-    slug: 'vanilla-weather-app',
-    title: 'Vanilla Weather',
-    description: 'Async APIs, accessible inputs, gentle error states.',
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    tag: 'JS App',
-    year: '2022',
-    demoUrl: 'https://harbourproject-weather.netlify.app/',
-    image: {
-      file: 'app_weather-responsive.png',
-      alt: 'Vanilla weather app screenshot',
-      width: 1408,
-      height: 764,
-    },
-  },
-  {
-    slug: 'dictionary-app',
-    title: 'Dictionary',
-    description: 'Word, phonetics, photos. A study in loading states.',
-    stack: ['HTML', 'CSS', 'React'],
-    tag: 'React · API',
-    year: '2022',
-    demoUrl: 'https://harbour-project-dictionaryapp.netlify.app/',
-    image: {
-      file: 'app_dictionary.png',
-      alt: 'Dictionary app screenshot',
-      width: 1236,
-      height: 1372,
-    },
-  },
-  {
-    slug: 'groceries-list-app',
-    title: 'Groceries List',
-    description: 'A focused state-management exercise.',
-    stack: ['HTML', 'CSS', 'React'],
-    tag: 'React',
-    year: '2023',
-    demoUrl: 'https://harbourproject-groceries-list.netlify.app/',
-    image: {
-      file: 'app_groceries-list.png',
-      alt: 'Groceries list app screenshot',
-      width: 1004,
-      height: 1356,
-    },
-  },
-  {
-    slug: 'responsive-portfolio',
-    title: 'Responsive Portfolio',
-    description: 'A static site built with HTML, CSS, and Bootstrap.',
-    stack: ['HTML', 'CSS', 'Bootstrap'],
-    tag: 'Landing',
-    year: '2023',
-    // The old demo address now serves this Angular site, so link the last
-    // commit of the Bootstrap version instead.
-    sourceUrl: 'https://github.com/asuvora-dev/portfolio_1/tree/129cf0a',
-    image: {
-      file: 'app_responsive-portfolio.png',
-      alt: 'Responsive portfolio website screenshot',
-      width: 1260,
-      height: 788,
     },
   },
 ];
