@@ -19,8 +19,9 @@
     align-items: center;
 
     @include breakpoints.tab-s {
-      grid-template-columns: 1.2fr 1fr;
+      grid-template-columns: 1fr auto;
       gap: 56px;
+      padding-block: 40px 24px;
     }
   }
 
@@ -28,15 +29,16 @@
     margin: 16px 0 0;
     font-family: var(--hrb-font-family-display);
     font-weight: var(--hrb-font-weight-regular);
-    font-size: clamp(40px, 5vw, 56px);
-    line-height: 1.08;
+    max-width: 720px;
+    font-size: clamp(44px, 6.4vw, 84px);
+    line-height: 1.04;
     letter-spacing: -0.005em;
     color: var(--hrb-color-text-heading);
   }
 
   &__hero-body {
     margin: 22px 0 0;
-    max-width: 480px;
+    max-width: 540px;
     font-size: var(--hrb-font-size-body);
     line-height: 1.7;
     color: var(--hrb-color-text-body);
@@ -49,50 +51,36 @@
     gap: 10px;
   }
 
-  &__hero-portrait {
-    align-self: center;
-    justify-self: center;
-    width: 100%;
-    max-width: 240px;
-
-    @include breakpoints.tab-s {
-      max-width: 380px;
-    }
-
-    img {
-      aspect-ratio: 4 / 5;
-      width: 100%;
-      border-radius: 16px;
-      object-fit: cover;
-      border: 1px solid var(--hrb-color-border-subtle);
-      display: block;
-
-      @include breakpoints.tab-s {
-        border-radius: 80px;
-        corner-shape: superellipse(0.5);
-      }
-    }
-  }
-
   &__hero-sticker {
-    display: none;
+    display: inline-flex;
+    justify-self: start;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    transform: rotate(-2deg);
+    background: var(--hrb-color-surface);
+    border: 1px solid var(--hrb-color-border-subtle);
+    border-radius: 14px;
+    font-family: var(--hrb-font-family-display);
+    font-style: italic;
+    font-size: 17px;
+    color: var(--hrb-color-text-body);
+    text-decoration: none;
+    transition: transform var(--hrb-motion-duration) var(--hrb-motion-ease);
 
     @include breakpoints.tab-s {
-      display: inline-flex;
-      position: absolute;
-      top: 12px;
-      right: -45px;
+      justify-self: end;
       transform: rotate(6deg);
-      align-items: center;
-      gap: 10px;
-      padding: 12px 18px;
-      background: var(--hrb-color-surface);
-      border: 1px solid var(--hrb-color-border-subtle);
-      border-radius: 14px;
-      font-family: var(--hrb-font-family-display);
-      font-style: italic;
-      font-size: 17px;
-      color: var(--hrb-color-text-body);
+      font-size: 20px;
+    }
+
+    &:hover {
+      transform: rotate(0deg);
+      color: var(--hrb-color-accent-primary);
+    }
+
+    &:focus-visible {
+      @include mixins.focus-ring;
     }
   }
 
