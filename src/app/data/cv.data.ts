@@ -66,7 +66,7 @@ export const experience: readonly ExperienceEntry[] = [
   {
     title: "Middle HTML/CSS Developer",
     company: "BrainRocket Ltd · Limassol, Cyprus",
-    period: "Nov 2024 — Present",
+    period: "Nov 2024 — Jun 2026",
     progression: "Trainee → Junior → Middle",
     bullets: [
       "Developed and maintained UI across 10+ iGaming brands as part of a brand support team.",
