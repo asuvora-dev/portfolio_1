@@ -13,16 +13,21 @@
 
   &__hero {
     position: relative;
-    display: grid;
-    grid-template-columns: 1fr;
+    // The sticker sits beside the copy and wraps below it when space runs out.
+    display: flex;
+    flex-wrap: wrap;
     gap: 24px;
     align-items: center;
 
     @include breakpoints.tab-s {
-      grid-template-columns: 1fr auto;
-      gap: 56px;
+      gap: 40px 56px;
       padding-block: 40px 24px;
     }
+  }
+
+  &__hero-copy {
+    flex: 1 1 0;
+    min-width: min(100%, 540px);
   }
 
   &__hero-title {
@@ -53,7 +58,6 @@
 
   &__hero-sticker {
     display: inline-flex;
-    justify-self: start;
     align-items: center;
     gap: 10px;
     padding: 12px 18px;
@@ -69,7 +73,6 @@
     transition: transform var(--hrb-motion-duration) var(--hrb-motion-ease);
 
     @include breakpoints.tab-s {
-      justify-self: end;
       transform: rotate(6deg);
       font-size: 20px;
     }

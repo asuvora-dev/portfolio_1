@@ -1,4 +1,5 @@
 @use "../../../../styles/breakpoints" as breakpoints;
+@use "../../../../styles/mixins" as mixins;
 
 :host {
   display: block;
@@ -15,6 +16,40 @@
     padding: 32px 22px 24px;
 
     @include breakpoints.tab-s { padding: 56px 64px 32px; }
+  }
+
+  &__top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  &__social {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+  }
+
+  &__social-link {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--hrb-color-border-subtle);
+    border-radius: 50%;
+    background: var(--hrb-color-surface);
+    color: var(--hrb-color-text-body);
+
+    &:hover {
+      color: var(--hrb-color-accent-primary);
+      border-color: var(--hrb-color-accent-primary);
+    }
+
+    &:focus-visible { @include mixins.focus-ring; }
   }
 
   &__brand {
