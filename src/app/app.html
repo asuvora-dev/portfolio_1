@@ -1,8 +1,8 @@
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" (click)="skipToMain($event, main)">Skip to main content</a>
 
 <hrb-header />
 
-<main id="main" class="main">
+<main #main id="main" class="main" tabindex="-1">
   <router-outlet />
 </main>
 
@@ -10,13 +10,11 @@
 
 <!--
   Page-level sailboat watermark per Direction C. Source swaps with the
-  theme via the `watermarkSrc` signal on App (sailboat-ink-12.png for
-  light, sailboat-cream-18.png for dark). The PNGs are pre-rendered with
+  theme via the `watermarkSrc` signal on App (sailboat-ink-12 for
+  light, sailboat-cream-18 for dark). The images are pre-rendered with
   the design's baked opacities; we just position and theme-swap them.
+  The wrapper crops the bleed so it can't widen the page on phones.
 -->
-<img
-  class="page-watermark"
-  [src]="watermarkSrc()"
-  alt=""
-  aria-hidden="true"
-/>
+<div class="page-watermark" aria-hidden="true">
+  <img [src]="watermarkSrc()" width="700" height="700" alt="" />
+</div>

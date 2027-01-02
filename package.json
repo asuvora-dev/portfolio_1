@@ -5,18 +5,21 @@
     "ng": "ng",
     "build:sprite": "node scripts/build-sprite.mjs",
     "build:icons": "node scripts/build-icons.mjs",
-    "build:assets": "npm run build:sprite && npm run build:icons",
+    "build:images": "node scripts/build-images.mjs",
+    "build:assets": "npm run build:sprite && npm run build:icons && npm run build:images",
     "prestart": "npm run build:assets",
     "prebuild": "npm run build:assets",
     "prewatch": "npm run build:assets",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test",
-    "serve:ssr:portfolio": "node dist/portfolio/server/server.mjs"
+    "test": "ng test"
   },
   "private": true,
   "packageManager": "npm@10.9.7",
+  "engines": {
+    "node": ">=20.11.0"
+  },
   "dependencies": {
     "@angular/common": "^21.2.0",
     "@angular/compiler": "^21.2.0",

@@ -6,14 +6,13 @@
         <span class="header__brand-name">
           anna<span class="header__brand-dot">.</span>s
         </span>
-        <span class="header__brand-meta">front-end · 🇺🇦 → 🇨🇾</span>
+        <span class="header__brand-meta">AI-driven web</span>
       </span>
     </a>
 
     <aside
       id="primary-menu"
       class="header__sidebar"
-      [attr.aria-hidden]="!isOpen()"
       #sidebar
     >
       <nav class="header__nav" aria-label="Primary">
@@ -51,10 +50,8 @@
       >
         @if (theme.mode() === 'dark') {
           <span aria-hidden="true">🌙</span>
-          <span class="header__theme-label">Dusk</span>
         } @else {
-          <span class="text-16" aria-hidden="true">☀</span>
-          <span class="header__theme-label">Day</span>
+          <span aria-hidden="true">☀</span>
         }
       </button>
 

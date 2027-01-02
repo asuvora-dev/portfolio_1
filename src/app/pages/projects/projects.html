@@ -1,32 +1,48 @@
 <section class="projects">
   <header class="projects__head">
-    <p class="eyebrow">Projects · 2022 — 26</p>
+    <p class="eyebrow">Projects · {{ years }}</p>
     <h1 class="projects__title">Things I&rsquo;ve <em>made</em>.</h1>
     <hrb-wave-underline width="280" />
   </header>
 
   <ul class="projects__list" role="list">
     @for (project of rows(); track project.slug) {
-      <li class="projects__row" [class.projects__row--reverse]="project.imageReverse">
+      <li class="projects__row" [id]="project.slug" [class.projects__row--reverse]="project.imageReverse">
         <div class="projects__frame">
-          @if (project.image.src) {
-            <img [src]="project.image.src" [alt]="project.image.alt" loading="lazy" />
-          } @else {
-            <span class="projects__frame-placeholder eyebrow">Image coming soon</span>
-          }
+          <img
+            [src]="imageSrc(project, 480)"
+            [srcset]="imageSrcset(project)"
+            sizes="(min-width: 768px) 38vw, 70vw"
+            [width]="project.image.width"
+            [height]="project.image.height"
+            [alt]="project.image.alt"
+            loading="lazy"
+          />
         </div>
         <div class="projects__copy">
           <span class="projects__index">— {{ project.index }}</span>
-          <h3 class="projects__name">{{ project.title }}</h3>
+          <h2 class="projects__name">{{ project.title }}</h2>
           <p class="projects__desc">{{ project.description }}</p>
+          <p class="projects__stack">{{ project.stack.join(' · ') }}</p>
           <div class="projects__links">
-            <a class="projects__link projects__link--demo" [href]="project.demoUrl" target="_blank" rel="noopener noreferrer">
-              Live demo ↗
-            </a>
+            @if (project.demoUrl) {
+              <a
+                class="projects__link projects__link--demo"
+                [href]="project.demoUrl"
+                [attr.aria-label]="'Live demo: ' + project.title"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live demo ↗
+              </a>
+            }
             @if (project.sourceUrl) {
-              <a class="projects__link projects__link--source" [href]="project.sourceUrl" target="_blank" rel="noopener noreferrer">
+              <a class="projects__link projects__link--source" [href]="project.sourceUrl" [attr.aria-label]="'Source: ' + project.title" target="_blank" rel="noopener noreferrer">
                 Source →
               </a>
+            }
+            @if (project.note) {
+              <span class="projects__note">{{ project.note }}</span>
             }
           </div>
         </div>

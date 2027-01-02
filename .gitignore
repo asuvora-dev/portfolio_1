@@ -57,3 +57,7 @@ Thumbs.db
 /public/icon-192.png
 /public/icon-512.png
 /public/site.webmanifest
+
+# Generated WebP copies (rebuilt by prebuild/prestart hooks).
+# Source of truth is public/images and public/watermarks.
+/public/generated

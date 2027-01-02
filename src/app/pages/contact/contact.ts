@@ -21,8 +21,8 @@ export class ContactPage {
   protected readonly email = "anna.svrva@gmail.com";
 
   protected readonly elsewhere: readonly ContactRow[] = [
-    { key: "LinkedIn", value: "/in/anna-svrv", href: "https://www.linkedin.com/in/anna-svrv/", external: true },
-    { key: "GitHub",   value: "@annasvrv",     href: "https://github.com/annasvrv",            external: true },
+    { key: "LinkedIn", value: "/in/asuvora",   href: "https://www.linkedin.com/in/asuvora/", external: true },
+    { key: "GitHub",   value: "@asuvora-dev",  href: "https://github.com/asuvora-dev",         external: true },
     { key: "CV (PDF)", value: "Download →",    href: "/anna-suvorova-cv.pdf" },
   ];
 }

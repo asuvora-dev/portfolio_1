@@ -87,6 +87,7 @@ $sidebar-max-width: 412px;
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--hrb-color-text-muted);
+    white-space: nowrap;
 
     @include breakpoints.tab-s { display: inline; }
   }
@@ -100,26 +101,20 @@ $sidebar-max-width: 412px;
   &__theme {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 6px 10px;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
     border-radius: 999px;
     background: transparent;
     border: 0;
+    font-size: 18px;
+    line-height: 1;
     color: var(--hrb-color-text-muted);
-    font-family: var(--hrb-font-family-body);
-    font-size: var(--hrb-font-size-eyebrow);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
     cursor: pointer;
 
     &:hover { color: var(--hrb-color-text-body); }
     &:focus-visible { @include mixins.focus-ring; }
-  }
-
-  &__theme-label {
-    display: none;
-
-    @include breakpoints.tab-s { display: inline; }
   }
 
   &__cta {
@@ -188,10 +183,19 @@ $sidebar-max-width: 412px;
     padding: 24px 22px;
     overflow-y: auto;
     transform: translateX(100%);
-    transition: transform 250ms var(--hrb-motion-ease);
+    // `visibility` keeps the closed drawer out of the tab order and away
+    // from screen readers; on tab-s+ the nav is always visible.
+    visibility: hidden;
+    transition:
+      transform 250ms var(--hrb-motion-ease),
+      visibility 250ms;
     z-index: 45;
 
-    .header--menu-open & { transform: translateX(0); }
+    .header--menu-open & {
+      transform: translateX(0);
+      visibility: visible;
+      transition: transform 250ms var(--hrb-motion-ease);
+    }
 
     @include breakpoints.tab-s {
       position: static;
@@ -203,6 +207,7 @@ $sidebar-max-width: 412px;
       box-shadow: none;
       padding: 0;
       overflow: visible;
+      visibility: visible;
       transform: none;
       transition: none;
       margin-inline: auto;

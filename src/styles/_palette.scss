@@ -13,18 +13,18 @@
   // Text
   --hrb-color-text-body:              #1f2a2e; // Ink
   --hrb-color-text-heading:           #1f2a2e;
-  --hrb-color-text-muted:             rgb(31 42 46 / 0.55);
+  --hrb-color-text-muted:             rgb(31 42 46 / 0.72);
   --hrb-color-text-inverse:           #f0ebdd;
 
   // Brand / accent
-  --hrb-color-accent-primary:         #4f7373; // Sea
+  --hrb-color-accent-primary:         #456666; // Sea
   --hrb-color-accent-primary-hover:   #3d5c5c;
   --hrb-color-accent-primary-pressed: #324d4d;
   --hrb-color-accent-secondary:       #8fa89b; // Sage
 
   // Borders & focus
   --hrb-color-border-subtle:          rgb(31 42 46 / 0.14);
-  --hrb-color-focus-ring:             rgb(79 115 115 / 0.45);
+  --hrb-color-focus-ring:             var(--hrb-color-accent-primary);
 
   // Status
   --hrb-color-status-error:           #b05656;
@@ -39,7 +39,7 @@
 
   --hrb-color-text-body:              #f0ebdd; // Cream
   --hrb-color-text-heading:           #f0ebdd;
-  --hrb-color-text-muted:             rgb(240 235 221 / 0.55);
+  --hrb-color-text-muted:             rgb(240 235 221 / 0.65);
   --hrb-color-text-inverse:           #16211e;
 
   --hrb-color-accent-primary:         #9cc0bd; // Sea Mist
@@ -48,7 +48,7 @@
   --hrb-color-accent-secondary:       #b5c9bb; // Sage Mist
 
   --hrb-color-border-subtle:          rgb(240 235 221 / 0.14);
-  --hrb-color-focus-ring:             rgb(156 192 189 / 0.45);
+  --hrb-color-focus-ring:             var(--hrb-color-accent-primary);
 
   --hrb-color-status-error:           #d28080;
 }

@@ -2,11 +2,31 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Anna Severova — Portfolio</title>
+  <title>Web development profile</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Anna Severova — front-end developer portfolio.">
-  <meta name="theme-color" content="#ece9e6">
+  <meta name="description" content="AI-driven web development. Designed, planned and built from scratch. Contact for collaboration.">
+  <meta name="theme-color" content="#f0ebdd">
+
+  <!-- Link preview (messengers, LinkedIn). The image needs a full address. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Web development profile">
+  <meta property="og:description" content="AI-driven web development. Designed, planned and built from scratch. Contact for collaboration.">
+  <meta property="og:image" content="https://harbourproject-portfolio.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Set the theme before first paint so dark mode doesn't flash light.
+       Same key and rules as ThemeService. -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('hrb-theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
 
   <!-- Favicons (modern browsers prefer SVG; PNG is the fallback) -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -15,8 +35,8 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <!-- Preload critical fonts so first paint uses the real typeface -->
-  <link rel="preload" href="/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/playfair-display-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/dm-sans-upright-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/cormorant-garamond-upright-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
   <hrb-root></hrb-root>

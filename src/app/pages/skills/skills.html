@@ -1,0 +1,30 @@
+<section class="skills">
+  <header class="skills__head">
+    <p class="eyebrow">Skills</p>
+    <h1 class="skills__title">Skills, shown in <em>real work</em>.</h1>
+    <hrb-wave-underline width="280" />
+  </header>
+
+  <ul class="skills__list" role="list">
+    @for (skill of skills; track skill.title) {
+      <li class="skills__row">
+        <h2 class="skills__name">{{ skill.title }}</h2>
+        <div class="skills__copy">
+          <p class="skills__body">{{ skill.body }}</p>
+          <a class="skills__proof" routerLink="/projects" [fragment]="skill.proof.slug">
+            See it in {{ skill.proof.title }} →
+          </a>
+        </div>
+      </li>
+    }
+  </ul>
+
+  <section class="skills__tools" aria-labelledby="skills-tools">
+    <h2 id="skills-tools" class="eyebrow">Tools</h2>
+    <ul class="skills__tools-list" role="list">
+      @for (tool of tools; track tool) {
+        <li>{{ tool }}</li>
+      }
+    </ul>
+  </section>
+</section>

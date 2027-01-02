@@ -1,15 +1,12 @@
 <section class="home">
   <div class="home__hero">
     <div class="home__hero-copy">
-      <p class="eyebrow">Frontend developer</p>
-      <h1 class="home__hero-title">
-        Hello — I&rsquo;m <em>Anna</em>. Frontend developer based in Cyprus.
-      </h1>
+      <p class="eyebrow">AI-driven web development</p>
+      <h1 class="home__hero-title">Turning ideas into <br /><em>web products</em>.</h1>
       <hrb-wave-underline width="320" />
       <p class="home__hero-body">
-        Building accessible, production-ready interfaces across 10+ live products. Working in HTML,
-        SCSS, and modern CSS, with growing experience in React and TypeScript. Ukrainian by origin,
-        Cypriot by sea.
+        Websites and web apps, designed and planned by a human and built with AI. Nothing goes live
+        until it works as planned.
       </p>
       <div class="home__hero-cta">
         <a class="btn btn--primary" routerLink="/projects">See my work →</a>
@@ -17,13 +14,10 @@
       </div>
     </div>
 
-    <div class="home__hero-portrait">
-      <img src="/images/my_photo-sail.jpg" alt="Portrait of Anna" />
-    </div>
-    <div class="home__hero-sticker" aria-hidden="true">
-      <hrb-logo [size]="26" />
-      <span>open for work</span>
-    </div>
+    <a class="home__hero-sticker" routerLink="/contact">
+      <hrb-logo [size]="26" aria-hidden="true" />
+      <span>contact me for collaboration</span>
+    </a>
   </div>
 
   <div class="home__work">
@@ -40,20 +34,32 @@
     <ul class="home__work-grid" role="list">
       @for (project of featured; track project.slug) {
         <li class="home__work-card">
-          <a
-            [href]="project.demoUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="home__work-link"
-          >
+          @if (project.demoUrl ?? project.sourceUrl; as url) {
+            <a [href]="url" target="_blank" rel="noopener noreferrer" class="home__work-link">
+              <ng-container [ngTemplateOutlet]="card" />
+            </a>
+          } @else {
+            <a routerLink="/projects" [fragment]="project.slug" class="home__work-link">
+              <ng-container [ngTemplateOutlet]="card" />
+            </a>
+          }
+          <ng-template #card>
             <div class="home__work-frame">
-              <img [src]="project.image.src" [alt]="project.image.alt" loading="lazy" />
+              <img
+                [src]="imageSrc(project, 480)"
+                [srcset]="imageSrcset(project)"
+                sizes="(min-width: 768px) 38vw, 70vw"
+                [width]="project.image.width"
+                [height]="project.image.height"
+                [alt]="project.image.alt"
+                loading="lazy"
+              />
             </div>
             <div class="home__work-meta">
               <h3>{{ project.title }}</h3>
               <span class="eyebrow">{{ project.tag }} · {{ project.year }}</span>
             </div>
-          </a>
+          </ng-template>
         </li>
       }
     </ul>

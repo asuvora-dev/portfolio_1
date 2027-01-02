@@ -8,15 +8,26 @@
         </p>
       </div>
 
-      <div class="footer__contact">
-        <a class="footer__email" [href]="'mailto:' + email">{{ email }}</a>
-        <p class="footer__location">Larnaca, Cyprus</p>
-      </div>
+      <ul class="footer__social" role="list">
+        @for (link of social; track link.icon) {
+          <li>
+            <a
+              class="footer__social-link"
+              [href]="link.href"
+              [attr.aria-label]="link.label"
+              [title]="link.label"
+              [attr.target]="link.external ? '_blank' : null"
+              [attr.rel]="link.external ? 'noopener noreferrer' : null"
+            >
+              <hrb-icon [name]="link.icon" [size]="22" />
+            </a>
+          </li>
+        }
+      </ul>
     </div>
 
     <div class="footer__bottom">
       <span>© Anna S · {{ currentYear }}</span>
-      <span>Made with attention</span>
     </div>
   </div>
 </footer>

@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 
 import { LogoComponent } from '../../shared/logo/logo';
+import { WaveUnderlineComponent } from '../../shared/wave-underline/wave-underline';
 import { ViewportService } from '../../core/viewport/viewport.service';
 
 interface Value {
@@ -12,7 +13,7 @@ interface Value {
   selector: 'hrb-about-page',
   standalone: true,
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [LogoComponent],
+  imports: [LogoComponent, WaveUnderlineComponent],
   templateUrl: './about.html',
   styleUrl: './about.scss',
 })
@@ -22,15 +23,15 @@ export class AboutPage {
   protected readonly values: readonly Value[] = [
     {
       title: 'Discipline.',
-      body: 'Swimming and running taught me how to keep showing up. The same muscle solves frontend problems.',
+      body: 'Regular swimming and running taught me to be consistent, and I work the same way.',
     },
     {
       title: 'Curiosity.',
-      body: 'Traveling, learning, stargazing — I move toward what I don’t yet understand.',
+      body: 'I like to find out what new tools can do, and I try them in real products.',
     },
     {
       title: 'Adaptability.',
-      body: 'New cities, new stacks, new teams. I get my bearings faster than I used to.',
+      body: 'Challenges don’t scare me. They make me stronger and more experienced.',
     },
   ];
 }

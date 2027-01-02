@@ -35,8 +35,8 @@ export const profile = {
   location: "Larnaca, Cyprus, 6041",
   email: "anna.svrva@gmail.com",
   links: [
-    { label: "github.com/annasvrv",   href: "https://github.com/annasvrv" },
-    { label: "linkedin.com/in/annasvrv", href: "https://www.linkedin.com/in/annasvrv/" },
+    { label: "github.com/asuvora-dev", href: "https://github.com/asuvora-dev" },
+    { label: "linkedin.com/in/asuvora", href: "https://www.linkedin.com/in/asuvora/" },
   ] satisfies readonly ContactLink[] as readonly ContactLink[],
   /** Path served from public/. Update when the PDF export is refreshed. */
   pdfHref: "/anna-suvorova-cv.pdf",
@@ -66,7 +66,7 @@ export const experience: readonly ExperienceEntry[] = [
   {
     title: "Middle HTML/CSS Developer",
     company: "BrainRocket Ltd · Limassol, Cyprus",
-    period: "Nov 2024 — Present",
+    period: "Nov 2024 — Jun 2026",
     progression: "Trainee → Junior → Middle",
     bullets: [
       "Developed and maintained UI across 10+ iGaming brands as part of a brand support team.",

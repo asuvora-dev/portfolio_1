@@ -3,7 +3,9 @@ import {
   Component,
   ElementRef,
   HostListener,
+  Injector,
   PLATFORM_ID,
+  afterNextRender,
   effect,
   inject,
   signal,
@@ -33,6 +35,7 @@ interface NavItem {
 })
 export class HeaderComponent {
   private readonly router = inject(Router);
+  private readonly injector = inject(Injector);
   private readonly platformId = inject(PLATFORM_ID);
   private readonly isBrowser = isPlatformBrowser(this.platformId);
   protected readonly theme = inject(ThemeService);
@@ -43,8 +46,9 @@ export class HeaderComponent {
 
   protected readonly navItems: readonly NavItem[] = [
     { path: "/",         label: "Home",     title: "Homepage" },
-    { path: "/about",    label: "About",    title: "About Anna" },
     { path: "/projects", label: "Projects", title: "Selected work" },
+    { path: "/skills",   label: "Skills",   title: "What gets built, and how" },
+    { path: "/about",    label: "About",    title: "About Anna" },
     { path: "/contact",  label: "Contact",  title: "Get in touch" },
   ];
 
@@ -85,11 +89,11 @@ export class HeaderComponent {
   }
 
   private focusFirstLink(): void {
-    if (!this.isBrowser) return;
-    queueMicrotask(() => {
-      this.sidebar()
-        ?.nativeElement.querySelector<HTMLAnchorElement>("a")
-        ?.focus();
-    });
+    // The closed drawer is `visibility: hidden`, so wait until the open
+    // class is in the DOM before moving focus into it.
+    afterNextRender(
+      () => this.sidebar()?.nativeElement.querySelector<HTMLAnchorElement>("a")?.focus(),
+      { injector: this.injector },
+    );
   }
 }

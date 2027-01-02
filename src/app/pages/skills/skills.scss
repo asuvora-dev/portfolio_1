@@ -1,0 +1,113 @@
+@use '../../../styles/breakpoints' as breakpoints;
+@use '../../../styles/mixins' as mixins;
+
+.skills {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 1280px;
+  padding: 12px 22px 32px;
+
+  @include breakpoints.tab-s {
+    padding: 16px 64px 56px;
+  }
+
+  &__head {
+    margin-bottom: 28px;
+
+    @include breakpoints.tab-s {
+      margin-bottom: 48px;
+    }
+  }
+
+  &__title {
+    margin: 16px 0 6px;
+    font-family: var(--hrb-font-family-display);
+    font-weight: var(--hrb-font-weight-regular);
+    font-size: clamp(40px, 6vw, 60px);
+    line-height: 1.05;
+    letter-spacing: -0.005em;
+
+    em {
+      white-space: nowrap;
+    }
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__row {
+    display: grid;
+    gap: 10px;
+    padding-block: 24px;
+    border-top: 1px solid var(--hrb-color-border-subtle);
+
+    @include breakpoints.tab-s {
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      padding-block: 32px;
+    }
+  }
+
+  &__name {
+    margin: 0;
+    font-family: var(--hrb-font-family-display);
+    font-weight: var(--hrb-font-weight-regular);
+    font-size: clamp(28px, 3.4vw, 40px);
+    line-height: 1.1;
+  }
+
+  &__body {
+    margin: 0 0 14px;
+    max-width: 540px;
+    font-size: var(--hrb-font-size-body);
+    line-height: 1.7;
+    color: var(--hrb-color-text-body);
+  }
+
+  &__proof {
+    font-size: 14px;
+    font-weight: var(--hrb-font-weight-medium);
+    text-decoration: none;
+    color: var(--hrb-color-text-body);
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--hrb-color-accent-primary);
+
+    &:hover {
+      color: var(--hrb-color-accent-primary);
+    }
+
+    &:focus-visible {
+      @include mixins.focus-ring;
+    }
+  }
+
+  &__tools {
+    padding: 24px;
+    background: var(--hrb-color-surface-deep);
+    border-radius: 18px;
+
+    @include breakpoints.tab-s {
+      margin-top: 16px;
+      padding: 32px;
+    }
+
+    h2 {
+      margin: 0;
+    }
+  }
+
+  &__tools-list {
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 28px;
+    font-family: var(--hrb-font-family-display);
+    font-size: clamp(20px, 2.4vw, 26px);
+    line-height: 1.3;
+  }
+}
