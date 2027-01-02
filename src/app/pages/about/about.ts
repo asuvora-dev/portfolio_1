@@ -23,7 +23,7 @@ export class AboutPage {
   protected readonly values: readonly Value[] = [
     {
       title: 'Discipline.',
-      body: 'Swimming and running taught me how to keep showing up. The same muscle solves frontend problems.',
+      body: 'Swimming and running taught me how to keep showing up. The same muscle finishes projects.',
     },
     {
       title: 'Curiosity.',
