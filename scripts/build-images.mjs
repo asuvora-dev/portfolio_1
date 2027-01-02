@@ -17,7 +17,6 @@ const OUT = join(PUBLIC, "generated");
 
 // Widths are roughly 1x and 2x of the largest size each image is shown at.
 const JOBS = [
-  { files: ["images/my_photo-sail.jpg"], widths: [400, 800], quality: 80 },
   {
     files: ["watermarks/sailboat-ink-12.png", "watermarks/sailboat-cream-18.png"],
     widths: [700],
