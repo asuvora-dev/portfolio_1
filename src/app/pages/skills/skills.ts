@@ -47,7 +47,7 @@ export class SkillsPage {
     },
     {
       title: "Front-end development",
-      body: "Semantic HTML and custom SCSS for more than 10 live brands.",
+      body: "Semantic HTML and custom SCSS for more than 10 live brands, with close attention to detail.",
       proof: { slug: "PixMart_as", title: "Pixmart" },
     },
     {
