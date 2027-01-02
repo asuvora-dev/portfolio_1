@@ -32,7 +32,7 @@ describe('App', () => {
     ['/skills', 'real work'],
     ['/projects', 'made'],
     ['/cv', 'Anna Suvorova'],
-    ['/contact', 'crossing'],
+    ['/contact', 'idea'],
   ])('renders %s with one h1', async (url, text) => {
     const harness = await RouterTestingHarness.create(url);
     const headings = harness.routeNativeElement!.querySelectorAll('h1');
