@@ -47,7 +47,7 @@ export class SkillsPage {
     },
     {
       title: "Front-end development",
-      body: "Semantic HTML and custom SCSS for more than 10 live brands. This site works on a phone, with a keyboard, and in light and dark mode.",
+      body: "Semantic HTML and custom SCSS for more than 10 live brands.",
       proof: { slug: "PixMart_as", title: "Pixmart" },
     },
     {
