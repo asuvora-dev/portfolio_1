@@ -125,6 +125,8 @@
   }
 
   &__off-screen-quote {
+    // Keeps the text clear of the boat in the corner.
+    max-width: min(780px, 100% - 88px);
     margin: 12px 0 0;
     font-family: var(--hrb-font-family-display);
     font-weight: var(--hrb-font-weight-regular);
