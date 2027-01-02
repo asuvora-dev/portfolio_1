@@ -20,8 +20,8 @@ interface SocialLink {
 })
 export class FooterComponent {
   protected readonly social: readonly SocialLink[] = [
-    { icon: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/asuvora/", external: true },
     { icon: "mail", label: "Email", href: "mailto:anna.svrva@gmail.com", external: false },
+    { icon: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/asuvora/", external: true },
     { icon: "github", label: "GitHub", href: "https://github.com/asuvora-dev", external: true },
   ];
   protected readonly currentYear = new Date().getFullYear();
