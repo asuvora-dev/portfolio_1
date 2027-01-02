@@ -28,7 +28,7 @@ describe('App', () => {
 
   it.each([
     ['/', 'ideas'],
-    ['/about', 'Ukraine'],
+    ['/about', 'direct AI'],
     ['/skills', 'real work'],
     ['/projects', 'made'],
     ['/cv', 'Anna Suvorova'],

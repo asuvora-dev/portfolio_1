@@ -20,6 +20,7 @@
   }
 
   &__title {
+    text-wrap: balance;
     margin: 16px 0 6px;
     max-width: 880px;
     font-family: var(--hrb-font-family-display);
