@@ -23,15 +23,15 @@ export class AboutPage {
   protected readonly values: readonly Value[] = [
     {
       title: 'Discipline.',
-      body: 'Swimming and running taught me how to keep showing up. The same muscle finishes projects.',
+      body: 'Swimming and running taught me to keep going. I work the same way.',
     },
     {
       title: 'Curiosity.',
-      body: 'Traveling, learning, stargazing — I move toward what I don’t yet understand.',
+      body: 'I like learning new things and seeing new places.',
     },
     {
       title: 'Adaptability.',
-      body: 'New cities, new stacks, new teams. I get my bearings faster than I used to.',
+      body: 'I have changed cities, tools and teams. Each time I get used to it faster.',
     },
   ];
 }
