@@ -46,9 +46,9 @@ export class HeaderComponent {
 
   protected readonly navItems: readonly NavItem[] = [
     { path: "/",         label: "Home",     title: "Homepage" },
-    { path: "/about",    label: "About",    title: "About Anna" },
-    { path: "/skills",   label: "Skills",   title: "What gets built, and how" },
     { path: "/projects", label: "Projects", title: "Selected work" },
+    { path: "/skills",   label: "Skills",   title: "What gets built, and how" },
+    { path: "/about",    label: "About",    title: "About Anna" },
     { path: "/contact",  label: "Contact",  title: "Get in touch" },
   ];
 
