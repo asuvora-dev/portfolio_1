@@ -31,7 +31,7 @@ export class AboutPage {
     },
     {
       title: 'Adaptability.',
-      body: 'I have changed cities, tools and teams. Challenges don’t scare me. They make me stronger and more experienced.',
+      body: 'Challenges don’t scare me. They make me stronger and more experienced.',
     },
   ];
 }
