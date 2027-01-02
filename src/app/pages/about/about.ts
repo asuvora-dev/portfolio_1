@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 
 import { LogoComponent } from '../../shared/logo/logo';
+import { WaveUnderlineComponent } from '../../shared/wave-underline/wave-underline';
 import { ViewportService } from '../../core/viewport/viewport.service';
 
 interface Value {
@@ -12,7 +13,7 @@ interface Value {
   selector: 'hrb-about-page',
   standalone: true,
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [LogoComponent],
+  imports: [LogoComponent, WaveUnderlineComponent],
   templateUrl: './about.html',
   styleUrl: './about.scss',
 })

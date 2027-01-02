@@ -12,11 +12,15 @@
   }
 
   &__head {
-    margin-bottom: 24px;
+    margin-bottom: 28px;
+
+    @include breakpoints.tab-s {
+      margin-bottom: 40px;
+    }
   }
 
   &__title {
-    margin: 16px 0 0;
+    margin: 16px 0 6px;
     max-width: 880px;
     font-family: var(--hrb-font-family-display);
     font-weight: var(--hrb-font-weight-regular);
