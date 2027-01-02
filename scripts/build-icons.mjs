@@ -31,6 +31,12 @@ const HEADER_LOGO_SIZE = 32;
 // SVG viewBox is 640×640; padding 80 on each side gives ~12.5% margin.
 const PAD_RATIO = 0.125;
 
+// Home-screen tiles are solid: phones paint transparency black, which hides
+// the dark boat. The wider padding keeps it whole when Android crops to a circle.
+const TILE_BACKGROUND = "#f0ebdd";
+const TILE_PAD_RATIO = 0.18;
+const TRANSPARENT = { r: 0, g: 0, b: 0, alpha: 0 };
+
 async function main() {
   await mkdir(OUT, { recursive: true });
 
@@ -43,16 +49,16 @@ async function main() {
   // 2. PNG raster outputs at the four sizes that matter.
   const sizes = [
     { name: "favicon-96.png",       size: 96  },
-    { name: "apple-touch-icon.png", size: 180 },
-    { name: "icon-192.png",         size: 192 },
-    { name: "icon-512.png",         size: 512 },
+    { name: "apple-touch-icon.png", size: 180, tile: true },
+    { name: "icon-192.png",         size: 192, tile: true },
+    { name: "icon-512.png",         size: 512, tile: true },
   ];
 
-  for (const { name, size } of sizes) {
-    const inner = Math.round(size * (1 - PAD_RATIO * 2));
+  for (const { name, size, tile } of sizes) {
+    const inner = Math.round(size * (1 - (tile ? TILE_PAD_RATIO : PAD_RATIO) * 2));
     const offset = Math.round((size - inner) / 2);
 
-    // Render the SVG at the inner size, then composite onto a transparent
+    // Render the SVG at the inner size, then composite onto a
     // canvas of the full size so each icon has consistent breathing room.
     const rendered = await sharp(Buffer.from(svg), { density: 384 })
       .resize(inner, inner, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
@@ -64,7 +70,7 @@ async function main() {
         width: size,
         height: size,
         channels: 4,
-        background: { r: 0, g: 0, b: 0, alpha: 0 },
+        background: tile ? TILE_BACKGROUND : TRANSPARENT,
       },
     })
       .composite([{ input: rendered, top: offset, left: offset }])
@@ -88,8 +94,8 @@ async function main() {
 
   // 3. Web manifest for PWA install dialogs.
   const manifest = {
-    name: "Anna — Portfolio",
-    short_name: "AnnaS",
+    name: "Web development profile",
+    short_name: "Portfolio",
     start_url: "/",
     scope: "/",
     display: "standalone",
