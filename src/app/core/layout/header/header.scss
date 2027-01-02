@@ -101,27 +101,20 @@ $sidebar-max-width: 412px;
   &__theme {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 6px 10px;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
     border-radius: 999px;
     background: transparent;
     border: 0;
+    font-size: 18px;
+    line-height: 1;
     color: var(--hrb-color-text-muted);
-    font-family: var(--hrb-font-family-body);
-    font-size: var(--hrb-font-size-eyebrow);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
     cursor: pointer;
 
     &:hover { color: var(--hrb-color-text-body); }
     &:focus-visible { @include mixins.focus-ring; }
-  }
-
-  &__theme-label {
-    display: none;
-
-    // Five menu items need the room on tablets.
-    @include breakpoints.desk-s { display: inline; }
   }
 
   &__cta {
