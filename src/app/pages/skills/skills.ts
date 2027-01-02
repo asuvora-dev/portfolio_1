@@ -22,7 +22,7 @@ export class SkillsPage {
   protected readonly skills: readonly Skill[] = [
     {
       title: "Building with AI",
-      body: "I plan the product, direct Claude Code step by step and check the result. Cook Book was built this way and is online with 65 dishes in two languages.",
+      body: "I design and plan the product, direct Claude Code step by step and check the result. Cook Book was built this way and is online with 65 dishes in two languages.",
       proof: { slug: "cook-book", title: "Cook Book" },
     },
     {
