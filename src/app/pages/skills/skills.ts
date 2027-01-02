@@ -22,7 +22,7 @@ export class SkillsPage {
   protected readonly skills: readonly Skill[] = [
     {
       title: "Building with AI",
-      body: "I design and plan the product, direct Claude Code step by step and check the result. Cook Book was built this way and is online with 65+ dishes in two languages.",
+      body: "I design and plan the product, direct Claude Code step by step and check the result. Cook Book started with a site map, a recipe schema and a specification. It is now online with 65+ dishes in two languages.",
       proof: { slug: "cook-book", title: "Cook Book" },
     },
     {
@@ -32,7 +32,7 @@ export class SkillsPage {
     },
     {
       title: "System architecture",
-      body: "A website, an API, a database, emails and an admin area work together as one product. The database makes sure two people can’t book the same seat.",
+      body: "A site map and data structure defined before the build. A website, an API, a database, emails and an admin area working as one product, where two people can’t book the same seat.",
       proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
     },
     {
