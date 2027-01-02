@@ -22,32 +22,37 @@ export class SkillsPage {
   protected readonly skills: readonly Skill[] = [
     {
       title: "Building with AI",
-      body: "Claude Code, directed from the first idea to a working product: clear rules, a plan, checks. One result is a live recipe app with 65 dishes in two languages.",
+      body: "I plan the product, direct Claude Code step by step and check the result. Cook Book was built this way and is online with 65 dishes in two languages.",
       proof: { slug: "cook-book", title: "Cook Book" },
     },
     {
+      title: "Project governance",
+      body: "The design and code rules are written down, and so are the decisions and the reasons for them. AI works within these rules, and nothing goes live until I approve it.",
+      proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
+    },
+    {
+      title: "System architecture",
+      body: "A website, an API, a database, emails and an admin area work together as one product. The database makes sure two people can’t book the same seat.",
+      proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
+    },
+    {
       title: "Automation",
-      body: "New show times appear every night, 12 days ahead, with nobody at the keyboard. Old demo data is deleted after 30 days.",
+      body: "New show times are added every night, 12 days ahead. Demo data is deleted after 30 days.",
       proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
     },
     {
       title: "Protecting data",
-      body: "Sign-in keys that work only once, passwords that are never stored as text, and separate rights for visitors and admins.",
+      body: "Passwords are never stored as plain text, sign-in keys work only once, and visitors and admins have separate rights.",
       proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
     },
     {
-      title: "Careful front end",
-      body: "Hand-written HTML and SCSS, practised on 10+ live brands. This site works on a phone, with a keyboard, in light and dark.",
+      title: "Front-end development",
+      body: "I have written HTML and SCSS by hand for more than 10 live brands. This site works on a phone, with a keyboard, and in light and dark mode.",
       proof: { slug: "PixMart_as", title: "Pixmart" },
     },
     {
-      title: "Seeing the whole system",
-      body: "A website, an API, a database, emails and an admin area that work as one. Two people can never book the same seat.",
-      proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
-    },
-    {
-      title: "Ideas from scratch",
-      body: "No brief and no client: one file, nothing to install, and a ginger cat in the snow.",
+      title: "Creativity",
+      body: "Snow Day started as an idea in my head. I turned it into a simple, cute winter game where you build a snowman and play with a ginger cat.",
       proof: { slug: "snow-day", title: "Snow Day" },
     },
   ];
