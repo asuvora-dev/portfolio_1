@@ -13,6 +13,11 @@ export const routes: Routes = [
     title: "About — Anna",
   },
   {
+    path: "skills",
+    loadComponent: () => import("./pages/skills/skills").then((m) => m.SkillsPage),
+    title: "Skills — Anna",
+  },
+  {
     path: "projects",
     loadComponent: () => import("./pages/projects/projects").then((m) => m.ProjectsPage),
     title: "Projects — Anna",

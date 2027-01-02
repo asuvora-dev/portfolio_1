@@ -1,3 +1,4 @@
+import { ViewportScroller } from "@angular/common";
 import { ChangeDetectionStrategy, Component, computed, inject } from "@angular/core";
 import { RouterOutlet } from "@angular/router";
 
@@ -21,6 +22,12 @@ export class App {
       ? "/generated/sailboat-cream-18-700.webp"
       : "/generated/sailboat-ink-12-700.webp",
   );
+
+  constructor() {
+    // Links like /projects#cook-book must stop below the fixed header
+    // (112px at its tallest, see --hrb-header-height).
+    inject(ViewportScroller).setOffset([0, 128]);
+  }
 
   // With <base href="/"> a plain "#main" link would leave the current page
   // for the home page, so move focus here instead.

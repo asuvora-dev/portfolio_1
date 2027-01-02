@@ -50,7 +50,6 @@
     border: 1px solid var(--hrb-color-border-subtle);
     border-radius: 16px;
     overflow: hidden;
-    scroll-margin-top: 96px;
 
     @include breakpoints.tab-s {
       grid-template-columns: 1.1fr 1fr;

@@ -87,6 +87,7 @@ $sidebar-max-width: 412px;
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--hrb-color-text-muted);
+    white-space: nowrap;
 
     @include breakpoints.tab-s { display: inline; }
   }
@@ -119,7 +120,8 @@ $sidebar-max-width: 412px;
   &__theme-label {
     display: none;
 
-    @include breakpoints.tab-s { display: inline; }
+    // Five menu items need the room on tablets.
+    @include breakpoints.desk-s { display: inline; }
   }
 
   &__cta {
