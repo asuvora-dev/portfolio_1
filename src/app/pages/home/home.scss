@@ -148,6 +148,17 @@
     &:nth-child(even) .home__work-frame {
       background: var(--hrb-color-accent-secondary);
     }
+
+    // Two columns: swap the tones in every second row (checkerboard).
+    @include breakpoints.tab-s {
+      &:nth-child(4n + 3) .home__work-frame {
+        background: var(--hrb-color-accent-secondary);
+      }
+
+      &:nth-child(4n) .home__work-frame {
+        background: var(--hrb-color-surface-deep);
+      }
+    }
   }
 
   &__work-link {
