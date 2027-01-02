@@ -29,7 +29,7 @@ export const projects: readonly Project[] = [
     slug: 'cook-book',
     title: 'Cook Book',
     description:
-      'A recipe app for the phone: 65 dishes in English and Ukrainian, a servings scaler, and a cooking mode with timers that works offline.',
+      'A recipe app for the phone: 65+ dishes in English and Ukrainian, a servings scaler, and a cooking mode with timers that works offline.',
     stack: ['Astro', 'TypeScript', 'PWA'],
     tag: 'Web app',
     year: '2026',
@@ -45,7 +45,7 @@ export const projects: readonly Project[] = [
     slug: 'harbour-cinema',
     title: 'Harbour Cinema',
     description:
-      'A demo site for an invented cinema in Larnaca: films, show times, seat choice and a demo payment, in English and Greek.',
+      'A demo site for an invented cinema: films, show times, seat choice and a demo payment, in English and Greek.',
     stack: ['Next.js', 'TypeScript', 'NestJS', 'PostgreSQL'],
     tag: 'Full stack',
     year: '2026',
@@ -77,7 +77,7 @@ export const projects: readonly Project[] = [
     slug: 'binabox_as',
     title: 'Binabox Website',
     description:
-      'Multi-page landing for an NFT marketplace concept — roadmap, team, FAQ. Semantic HTML, custom CSS.',
+      'Multi-page website for an NFT marketplace concept: roadmap, team, FAQ. Semantic HTML, custom CSS.',
     stack: ['HTML', 'CSS'],
     tag: 'Website',
     year: '2024',
@@ -93,7 +93,7 @@ export const projects: readonly Project[] = [
     slug: 'PixMart_as',
     title: 'Pixmart Website',
     description:
-      'Landing for a digital-asset marketplace — category grids, pricing tiers, testimonials. Semantic HTML, hand-written CSS.',
+      'Landing page for a digital-asset marketplace: category grids, pricing tiers, testimonials. Semantic HTML, custom CSS.',
     stack: ['HTML', 'CSS'],
     tag: 'Website',
     year: '2024',
@@ -107,7 +107,7 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'react-weather-app',
-    title: 'React Weather',
+    title: 'Weather',
     description: 'A weather app from my first React steps: search any city and see the week ahead.',
     stack: ['HTML', 'CSS', 'React'],
     tag: 'React',

@@ -22,7 +22,7 @@ export class SkillsPage {
   protected readonly skills: readonly Skill[] = [
     {
       title: "Building with AI",
-      body: "I design and plan the product, direct Claude Code step by step and check the result. Cook Book was built this way and is online with 65 dishes in two languages.",
+      body: "I design and plan the product, direct Claude Code step by step and check the result. Cook Book was built this way and is online with 65+ dishes in two languages.",
       proof: { slug: "cook-book", title: "Cook Book" },
     },
     {
@@ -42,12 +42,12 @@ export class SkillsPage {
     },
     {
       title: "Protecting data",
-      body: "Passwords are never stored as plain text, sign-in keys work only once, and visitors and admins have separate rights.",
+      body: "Passwords are never stored as plain text, sign-in keys work only once, and users and admins have separate rights.",
       proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
     },
     {
       title: "Front-end development",
-      body: "I have written HTML and SCSS by hand for more than 10 live brands. This site works on a phone, with a keyboard, and in light and dark mode.",
+      body: "Semantic HTML and custom SCSS for more than 10 live brands. This site works on a phone, with a keyboard, and in light and dark mode.",
       proof: { slug: "PixMart_as", title: "Pixmart" },
     },
     {
