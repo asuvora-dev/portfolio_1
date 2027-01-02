@@ -27,7 +27,7 @@ export class SkillsPage {
     },
     {
       title: "Project governance",
-      body: "The design and code rules are written down, and so are the decisions and the reasons for them. AI works within these rules, and nothing goes live until I approve it.",
+      body: "Written design and code rules, documented decisions, and independent testing and security checks before release.",
       proof: { slug: "harbour-cinema", title: "Harbour Cinema" },
     },
     {
